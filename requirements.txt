@@ -1,0 +1,25 @@
+# Core Dependencies
+numpy
+pandas
+matplotlib
+opencv-python
+Pillow
+torch
+torchvision
+ultralytics
+networkx
+
+# For visualization
+graphviz
+matplotlib
+seaborn
+
+# For notebooks
+jupyter
+notebook
+
+# Optional: For frontend or app
+streamlit
+gradio
+
+

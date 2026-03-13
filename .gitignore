@@ -1,0 +1,46 @@
+# Python cache and environment
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+env/
+.venv/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+#  Virtual environment / dependency folders
+*.egg-info/
+dist/
+build/
+
+#  Large data and output files
+datasets/
+outputs/
+*.weights
+*.pt
+*.onnx
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Credentials or keys (if any)
+*.json
+*.yaml
+*.yml
+token.txt
+auth.json
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+temp/
+tmp/
+
